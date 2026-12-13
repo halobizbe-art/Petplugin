@@ -1,0 +1,13 @@
+name: PetSystem
+version: 1.0.0
+main: vn.petsystem.PetSystemPlugin
+api-version: '1.21.11'
+author: OpenAI
+description: Pet collection, naming, leveling and per-entity scaling system.
+commands:
+  pet:
+    description: Quan ly thu cung
+    usage: /pet
+permissions:
+  petsystem.admin:
+    default: op
