@@ -1,0 +1,45 @@
+settings:
+  max-active-pets: 1
+  max-owned-pets: 50
+  baby-by-default: true
+  capture-item: LEAD
+  capture-item-name: '&aLồng thu phục'
+  capture-item-lore: '&7Chuột phải vào động vật để thu phục.'
+  exp-per-minute: 2
+  exp-per-level: 100
+  scale-base: 0.50
+  scale-per-upgrade: 0.05
+  scale-max: 2.50
+  scale-upgrade-cost: 1000
+  upgrade-max: 40
+# Danh sách EntityType được phép dùng Scale Attribute.
+# Plugin vẫn kiểm tra Attribute thực tế trước khi áp dụng; không hỗ trợ thì bỏ qua an toàn.
+scale-entities:
+  - WOLF
+  - CAT
+  - FOX
+  - RABBIT
+  - PARROT
+  - AXOLOTL
+  - ALLAY
+  - TURTLE
+  - FROG
+  - CAMEL
+  - HORSE
+  - DONKEY
+  - MULE
+  - LLAMA
+  - GOAT
+  - PIG
+  - COW
+  - SHEEP
+  - CHICKEN
+  - OCELOT
+  - PANDA
+  - POLAR_BEAR
+  - BEE
+  - SNIFFER
+  - ARMADILLO
+  - BOGGED
+  - MOOSHROOM
+  
